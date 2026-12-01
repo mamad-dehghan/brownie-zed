@@ -1,0 +1,7 @@
+id = "brownie"
+name = "Brownie"
+schema_version = 1
+version = "1.0.0"
+authors = ["Mamad Dehghan"]
+description = "A warm, colorful theme that tastes like a salted caramel brownie. Six flavors, ported from VS Code."
+repository = "https://github.com/mamad-dehghan/brownie-zed"
